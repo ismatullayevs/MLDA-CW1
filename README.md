@@ -35,3 +35,5 @@ streamlit run app/Home.py
 - `notebooks/` — EDA, preparation, 3-model training and test evaluation
 - `app/` — multi-page Streamlit app
 - `report/` — written report draft
+
+Streamlit app link: https://mlda-cw1.streamlit.app
